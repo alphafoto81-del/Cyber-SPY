@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>MOHAMMAD KHAIR ABDULMAHDI HAMMAD AL-FRAIJAT | CV</title>
+<style>
+
+:root{
+  --navy:#102f46;
+  --navy-2:#17445f;
+  --blue:#2787a8;
+  --teal:#45a6b2;
+  --ink:#263744;
+  --muted:#647784;
+  --line:#e2ebf0;
+  --paper:#ffffff;
+  --soft:#f3f8fa;
+  --shadow:0 12px 34px rgba(16,47,70,.075);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:18px}
+body{
+  margin:0;width:100%;min-height:100%;
+  background:linear-gradient(145deg,#edf4f7 0%,#f8fbfc 48%,#eaf2f5 100%);
+  color:var(--ink);font-family:Inter,"Segoe UI",Arial,Helvetica,sans-serif;
+  overflow-x:hidden;overflow-y:auto;-webkit-font-smoothing:antialiased;
+}
+.cv{
+  position:relative;width:min(100% - 28px,980px);min-height:100svh;height:auto;
+  margin:22px auto;padding:clamp(18px,3.5vw,38px);
+  background:var(--paper);border:1px solid rgba(204,220,228,.8);
+  border-radius:22px;box-shadow:0 20px 65px rgba(16,47,70,.10);
+  display:flex;flex-direction:column;justify-content:flex-start;gap:15px;
+  overflow:visible;
+}
+.cv:before{
+  content:"";position:absolute;top:0;left:clamp(18px,3.5vw,38px);right:clamp(18px,3.5vw,38px);
+  height:5px;border-radius:0 0 8px 8px;
+  background:linear-gradient(90deg,var(--navy),var(--blue),var(--teal));
+}
+.header{
+  display:grid;grid-template-columns:minmax(0,1fr) clamp(100px,17vw,148px);
+  gap:clamp(14px,3vw,28px);align-items:center;
+  padding:8px 0 20px;border-bottom:1px solid var(--line);flex:0 0 auto;
+}
+.name{
+  margin:0;color:var(--navy);font-size:clamp(21px,4.3vw,34px);
+  line-height:1.12;font-weight:850;letter-spacing:-.55px;overflow-wrap:anywhere;
+}
+.role{
+  display:inline-flex;align-items:center;gap:7px;margin:12px 0 5px;
+  color:var(--blue);font-size:clamp(11px,1.8vw,14px);font-weight:800;
+  letter-spacing:.65px;line-height:1.4;
+}
+.role:before{content:"";width:22px;height:2px;border-radius:2px;background:var(--teal)}
+.location{margin:3px 0;color:var(--muted);font-size:13px;font-weight:600}
+.contacts{display:flex;flex-wrap:wrap;gap:7px 12px;margin-top:12px;font-size:12px;line-height:1.5}
+.contacts a{color:var(--blue);text-decoration:none;font-weight:700;overflow-wrap:anywhere}
+.contacts a:hover{text-decoration:underline;text-underline-offset:3px}
+.portrait{
+  display:block;width:100%;aspect-ratio:274/353;object-fit:cover;object-position:center;
+  border-radius:15px;border:4px solid #fff;outline:1px solid var(--line);
+  box-shadow:0 8px 22px rgba(16,47,70,.15);cursor:zoom-in;
+  background:linear-gradient(145deg,#eaf2f5,#dce9ee);
+}
+section{
+  position:relative;margin:0;padding:17px 19px 18px;flex:0 0 auto;
+  border:1px solid var(--line);border-radius:15px;background:#fff;
+  box-shadow:0 4px 15px rgba(16,47,70,.035);
+  animation:section-in .55s ease both;
+}
+section:nth-of-type(even){background:linear-gradient(135deg,#fff 0%,#fbfdfe 100%)}
+h2{
+  display:flex;align-items:center;gap:10px;margin:0 0 11px;
+  color:var(--navy);font-size:13px;line-height:1.25;font-weight:850;
+  letter-spacing:1px;text-transform:uppercase;
+}
+h2:before{content:"";width:4px;height:17px;flex:0 0 4px;border-radius:5px;background:linear-gradient(180deg,var(--blue),var(--teal))}
+p,.entry{margin:0;font-size:13px;line-height:1.65}
+p{color:#40515d}
+.entry{margin:7px 0;color:#304552}
+.entry:first-of-type{font-weight:700;color:var(--navy-2)}
+.entry.subline{font-size:12px;color:var(--muted);font-weight:500}
+ul{list-style:none;margin:0;padding:0}
+li{
+  position:relative;padding:7px 0 7px 18px;margin:0;
+  font-size:12.5px;line-height:1.5;color:#3b4e5a;
+  border-bottom:1px solid #edf2f5;
+}
+li:last-child{border-bottom:0;padding-bottom:0}
+li:before{
+  content:"";position:absolute;left:1px;top:14px;width:7px;height:7px;
+  border-radius:50%;background:var(--teal);box-shadow:0 0 0 3px rgba(69,166,178,.12)
+}
+.cert-link{
+  display:inline;color:#187b9d;text-decoration:none;text-underline-offset:3px;
+  font-weight:750;cursor:pointer;border:0;background:#eaf5f8;
+  border-radius:20px;padding:3px 9px;margin-inline-start:4px;
+  font:inherit;font-size:.9em;transition:background .2s,transform .2s;
+}
+.cert-link:hover{background:#d9edf2;transform:translateY(-1px)}
+.cert-link:focus-visible,.portrait:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.subline{color:#52636e}
+section:nth-of-type(3) ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+section:nth-of-type(4) .entry{
+  position:relative;margin:0 0 10px;padding:3px 0 5px 20px;
+  border-left:2px solid #d9e9ee;line-height:1.5;
+}
+section:nth-of-type(4) .entry:before{
+  content:"";position:absolute;left:-6px;top:9px;width:10px;height:10px;
+  border-radius:50%;background:var(--blue);border:2px solid #fff;
+  box-shadow:0 0 0 2px #d8e9ee;
+}
+section:nth-of-type(4) .entry:last-child{margin-bottom:0}
+section:nth-of-type(5) ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px}
+section:nth-of-type(5) li{padding-top:8px;padding-bottom:8px}
+section:nth-of-type(5) li:before{top:15px}
+.modal{
+  position:fixed;inset:0;z-index:30;display:none;align-items:center;justify-content:center;
+  padding:16px;background:rgba(5,18,28,.91);backdrop-filter:blur(8px);
+}
+.modal.open{display:flex}
+.modal-panel{position:relative;max-width:100%;max-height:100%;display:flex;align-items:center;justify-content:center}
+.modal img{
+  display:block;max-width:calc(100vw - 32px);max-height:calc(100dvh - 32px);
+  width:auto;height:auto;object-fit:contain;background:#fff;
+  border-radius:8px;box-shadow:0 15px 50px #0008;cursor:zoom-in;
+}
+.modal img.zoomed{max-width:none;max-height:none}
+.modal-scroll{max-width:100%;max-height:100%;overflow:auto;display:flex;align-items:center;justify-content:center}
+.close{
+  position:fixed;right:16px;top:16px;z-index:32;width:43px;height:43px;
+  border:1px solid #ffffff70;border-radius:50%;background:#102f46e8;
+  color:white;font-size:27px;line-height:1;cursor:pointer;
+}
+.float-contact{
+  position:fixed;right:max(14px,env(safe-area-inset-right));top:50%;
+  transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:11px;
+}
+.float-contact a{
+  width:48px;height:48px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(16,47,70,.88);color:#fff;text-decoration:none;
+  box-shadow:0 0 0 4px rgba(39,135,168,.12),0 6px 18px rgba(16,47,70,.22);
+  border:1px solid rgba(255,255,255,.65);backdrop-filter:blur(8px);
+  transition:transform .25s,box-shadow .25s,background .25s;
+  animation:soft-glow 3s ease-in-out infinite;
+}
+.float-contact a:hover{transform:scale(1.08);background:var(--blue);box-shadow:0 0 0 6px rgba(39,135,168,.13),0 8px 22px rgba(16,47,70,.25)}
+.float-contact a svg{width:21px;height:21px;fill:currentColor}
+.float-contact a:focus-visible,.language-toggle:focus-visible,.viewer-nav:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.language-toggle{
+  position:fixed;left:50%;bottom:max(72px,calc(env(safe-area-inset-bottom) + 56px));transform:translateX(-50%);
+  z-index:21;border:1px solid rgba(255,255,255,.65);border-radius:24px;
+  padding:10px 22px;background:rgba(16,47,70,.9);color:#fff;font-weight:800;
+  font-size:13px;letter-spacing:.2px;box-shadow:0 5px 18px rgba(16,47,70,.2);
+  backdrop-filter:blur(8px);cursor:pointer;min-width:112px;
+  transition:opacity .35s ease,transform .35s ease,visibility .35s ease;
+}
+
+.pdf-download{
+  position:fixed;left:50%;bottom:max(12px,env(safe-area-inset-bottom));transform:translateX(-50%);
+  z-index:21;border:1px solid rgba(255,255,255,.65);border-radius:24px;
+  padding:10px 22px;background:rgba(39,135,168,.94);color:#fff;font-weight:800;
+  font-size:13px;letter-spacing:.2px;box-shadow:0 5px 18px rgba(16,47,70,.2);
+  backdrop-filter:blur(8px);cursor:pointer;min-width:112px;
+  transition:opacity .35s ease,transform .35s ease,visibility .35s ease;
+}
+.pdf-download:hover{background:#17445f}
+.pdf-download:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.viewer-nav{
+  position:fixed;top:50%;transform:translateY(-50%);z-index:33;width:44px;height:44px;
+  border:1px solid #ffffff88;border-radius:50%;background:#102f46e8;color:white;
+  font-size:25px;cursor:pointer;
+}
+.viewer-prev{left:14px}.viewer-next{right:14px}
+.float-contact,.language-toggle,.pdf-download{
+  opacity:1;visibility:visible;transition:opacity .35s ease,visibility .35s ease,transform .35s ease;
+}
+body.controls-hidden .float-contact,body.controls-hidden .language-toggle,body.controls-hidden .pdf-download{opacity:0;visibility:hidden;pointer-events:none}
+body.controls-hidden .language-toggle{transform:translate(-50%,10px)}
+body.controls-hidden .pdf-download{transform:translate(-50%,10px)}
+body.controls-hidden .float-contact{transform:translate(12px,-50%)}
+body.modal-open .float-contact,body.modal-open .language-toggle,body.modal-open .pdf-download{opacity:0;visibility:hidden}
+html[lang="ar"] .cv{direction:rtl;text-align:right}
+html[lang="ar"] .header{direction:rtl}
+html[lang="ar"] .contacts{direction:rtl}
+html[lang="ar"] li{padding-left:0;padding-right:18px}
+html[lang="ar"] li:before{left:auto;right:1px}
+html[lang="ar"] .name{letter-spacing:0}
+html[lang="ar"] section:nth-of-type(4) .entry{padding:3px 20px 5px 0;border-left:0;border-right:2px solid #d9e9ee}
+html[lang="ar"] section:nth-of-type(4) .entry:before{left:auto;right:-6px}
+html[lang="ar"] h2{letter-spacing:0}
+@keyframes soft-glow{
+  0%,100%{box-shadow:0 0 0 4px rgba(39,135,168,.10),0 6px 18px rgba(16,47,70,.20)}
+  50%{box-shadow:0 0 0 6px rgba(39,135,168,.16),0 6px 22px rgba(16,47,70,.24)}
+}
+@keyframes section-in{from{opacity:.75;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:620px){
+  .cv{width:calc(100% - 16px);margin:8px auto;padding:22px 14px 84px;border-radius:17px;gap:11px}
+  .cv:before{left:14px;right:14px}
+  .header{grid-template-columns:minmax(0,1fr) 88px;gap:12px;padding-bottom:15px}
+  .name{font-size:clamp(17px,5vw,24px);line-height:1.14}
+  .role{font-size:10px;letter-spacing:.25px;margin-top:9px}
+  .location{font-size:11px}
+  .contacts{font-size:10px;gap:4px 8px;margin-top:8px}
+  .portrait{border-radius:12px;border-width:3px}
+  section{padding:14px 13px 15px;border-radius:13px}
+  h2{font-size:11.5px;margin-bottom:8px}
+  p,.entry{font-size:12px;line-height:1.58}
+  li{font-size:11.5px;line-height:1.48}
+  section:nth-of-type(3) ul,section:nth-of-type(5) ul{grid-template-columns:1fr}
+  .float-contact{right:max(8px,env(safe-area-inset-right));gap:8px}
+  .float-contact a{width:42px;height:42px}
+  .float-contact a svg{width:19px;height:19px}
+  .language-toggle{bottom:max(68px,calc(env(safe-area-inset-bottom) + 52px));padding:9px 19px}
+  .pdf-download{bottom:max(10px,env(safe-area-inset-bottom));padding:9px 19px}
+}
+@media(max-width:360px){
+  .header{grid-template-columns:minmax(0,1fr) 72px;gap:9px}
+  .name{font-size:16px}
+  .role{font-size:9px}
+  .contacts{font-size:9px}
+}
+@media(min-width:900px){
+  .cv{margin:28px auto;padding:42px 48px;gap:17px}
+  .cv:before{left:48px;right:48px}
+  .header{padding-bottom:24px}
+  section{padding:20px 23px}
+  p,.entry{font-size:13.5px}
+  li{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+}
+
+</style>
+</head>
+<body class="controls-hidden">
+<main class="cv">
+<header class="header">
+<div>
+<h1 class="name">MOHAMMAD KHAIR ABDULMAHDI HAMMAD AL-FRAIJAT</h1>
+<div class="role">CATH LAB TECHNICIAN | REGISTERED NURSE</div>
+<div class="location">Al-Karak, Jordan</div>
+<div class="contacts">
+<a href="tel:0797408975">0797408975</a>
+<span>|</span>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=mohammedkher445%40gmail.com" target="_blank" rel="noopener noreferrer">mohammedkher445@gmail.com</a>
+</div>
+</div>
+<img class="portrait" id="portrait" alt="MOHAMMAD KHAIR ABDULMAHDI HAMMAD AL-FRAIJAT" tabindex="0">
+</header>
+
+<section>
+<h2>PROFESSIONAL SUMMARY</h2>
+<p>Cath Lab Technician and Registered Nurse with 4 years of experience in cardiac catheterization and 2 years of experience in the Cardiac Care Unit (CCU). Experienced in supporting diagnostic and interventional cardiac procedures, patient care, emergency management, hemodynamic monitoring, and the use of Cath Lab equipment. Holds a Bachelor’s Degree in Nursing and a Professional Diploma in Diagnostic &amp; Interventional Cardiac Catheterization from The Consultation and Training Center, Applied Science Private University.</p>
+</section>
+
+<section>
+<h2>EDUCATION</h2>
+<div class="entry">Bachelor’s Degree in Nursing | Mutah University | 2021 <button class="cert-link" data-cert="1">(Click to view)</button></div>
+<div class="entry subline">Graduated with a Very Good rating.</div>
+<div class="entry">Professional Diploma in Diagnostic &amp; Interventional Cardiac Catheterization | The Consultation and Training Center, Applied Science Private University | 2023–2024 <button class="cert-link" data-cert="3">(Click to view)</button></div>
+</section>
+
+<section>
+<h2>CERTIFICATIONS &amp; PROFESSIONAL TRAINING</h2>
+<ul>
+<li>ACLS — Advanced Cardiovascular Life Support <button class="cert-link" data-cert="5">(Click to view)</button></li>
+<li>BLS — Basic Life Support <button class="cert-link" data-cert="6">(Click to view)</button></li>
+<li>Infection Prevention and Control <button class="cert-link" data-cert="4">(Click to view)</button></li>
+<li>Management of Cardiac Arrhythmias <button class="cert-link" data-cert="7">(Click to view)</button></li>
+<li>Professional Diploma in Diagnostic &amp; Interventional Cardiac Catheterization — The Consultation and Training Center, Applied Science Private University <button class="cert-link" data-cert="3">(Click to view)</button></li>
+</ul>
+</section>
+
+<section>
+<h2>WORK EXPERIENCE</h2>
+<div class="entry">Tafileh Governmental Hospital — Cath Lab Technician | 3 years <button class="cert-link" data-cert="9">(Click to view)</button></div>
+<div class="entry">Al-Bashir Hospital — Cath Lab Technician | 1 year <button class="cert-link" data-cert="8">(Click to view)</button></div>
+<div class="entry">Tafileh Governmental Hospital — Cardiac Care Unit (CCU) | 2 years <button class="cert-link" data-cert="9">(Click to view)</button></div>
+</section>
+
+<section>
+<h2>TECHNICAL &amp; CLINICAL SKILLS</h2>
+<ul>
+<li>Diagnostic Coronary Angiography and Percutaneous Coronary Intervention (PCI)</li>
+<li>Radial and Femoral Vascular Access; Sheath Removal</li>
+<li>Hemodynamic Monitoring; Temporary Pacemaker and Intra-Aortic Balloon Pump (IABP)</li>
+<li>Patient Preparation and Post-Procedural Care</li>
+<li>Management of Cardiac Emergencies and Cath Lab Complications</li>
+<li>Infection Control and Radiation Safety</li>
+<li>Medical Documentation and Clinical Handover</li>
+<li>Pericardiocentesis (Pericardial Fluid Aspiration)</li>
+</ul>
+</section>
+
+<section>
+<h2>LANGUAGES</h2>
+<p>Arabic: Native | English: Good</p>
+</section>
+
+<section>
+<h2>PROFESSIONAL LICENSE</h2>
+<div class="entry"> <button class="cert-link" data-cert="2">Nursing Practice License - Jordanian Ministry of Health (Click to view)</button></div>
+</section>
+</main>
+
+<nav class="float-contact" aria-label="Quick contact">
+<a href="tel:0797408975" aria-label="Call 0797408975" title="Call">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.56 3.58.56a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.19 2.46.56 3.58a1 1 0 01-.25 1.01z"/></svg></a>
+<a href="https://wa.me/962797408975" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp 0797408975" title="WhatsApp">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.82 11.82 0 0012.08 0C5.55 0 .24 5.31.24 11.84c0 2.09.55 4.13 1.6 5.93L.14 24l6.38-1.67a11.8 11.8 0 005.56 1.41h.01c6.53 0 11.84-5.31 11.84-11.84 0-3.17-1.23-6.15-3.41-8.42zM12.09 21.7a9.83 9.83 0 01-5.01-1.37l-.36-.21-3.79.99 1.01-3.69-.23-.38a9.82 9.82 0 01-1.51-5.2c0-5.43 4.42-9.85 9.86-9.85a9.78 9.78 0 016.97 2.89 9.78 9.78 0 012.89 6.97c0 5.43-4.42 9.85-9.84 9.85zm5.41-7.37c-.3-.15-1.78-.88-2.06-.98-.28-.1-.48-.15-.68.15-.2.3-.78.98-.96 1.18-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.89-.79-1.5-1.77-1.68-2.07-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.49-.5-.68-.51h-.58c-.2 0-.53.08-.81.38-.28.3-1.06 1.03-1.06 2.51s1.09 2.91 1.24 3.11c.15.2 2.14 3.27 5.19 4.59.73.31 1.3.5 1.75.64.74.24 1.41.21 1.94.13.59-.09 1.78-.73 2.03-1.43.25-.7.25-1.3.18-1.43-.08-.13-.28-.2-.58-.35z"/></svg></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=mohammedkher445%40gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email mohammedkher445@gmail.com" title="Gmail">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5z"/></svg></a>
+</nav>
+<button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language">العربية</button>
+<button class="pdf-download" id="pdfDownload" type="button" aria-label="Download PDF">تحميل PDF</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true">
+<button class="close" id="close" aria-label="Close">×</button>
+<button class="viewer-nav viewer-prev" id="viewerPrev" type="button" aria-label="Previous certificate">‹</button>
+<button class="viewer-nav viewer-next" id="viewerNext" type="button" aria-label="Next certificate">›</button>
+<div class="modal-panel"><div class="modal-scroll" id="modalScroll"><img id="modalImage" alt="Preview"></div></div>
+</div>
+
+<script>
+const portraitSrc="assets/portrait.png";
+const certificatePaths = {"1":"assets/certificates/1.jpg","2":"assets/certificates/2.jpg","3":"assets/certificates/3.jpg","4":"assets/certificates/4.jpg","5":"assets/certificates/5.jpg","6":"assets/certificates/6.jpg","7":"assets/certificates/7.jpg","8":"assets/certificates/8.jpg","9":"assets/certificates/9.jpg"};
+
+const translations = {
+  en: {
+    name:"MOHAMMAD KHAIR ABDULMAHDI HAMMAD AL-FRAIJAT",
+    role:"CATH LAB TECHNICIAN | REGISTERED NURSE", location:"Al-Karak, Jordan",
+    headings:["PROFESSIONAL SUMMARY","EDUCATION","CERTIFICATIONS & PROFESSIONAL TRAINING","WORK EXPERIENCE","TECHNICAL & CLINICAL SKILLS","LANGUAGES","PROFESSIONAL LICENSE"],
+    summary:"Cath Lab Technician and Registered Nurse with 4 years of experience in cardiac catheterization and 2 years of experience in the Cardiac Care Unit (CCU). Experienced in supporting diagnostic and interventional cardiac procedures, patient care, emergency management, hemodynamic monitoring, and the use of Cath Lab equipment. Holds a Bachelor’s Degree in Nursing and a Professional Diploma in Diagnostic & Interventional Cardiac Catheterization from The Consultation and Training Center, Applied Science Private University.",
+    education:[
+      "Bachelor’s Degree in Nursing | Mutah University | 2021 <button class=\"cert-link\" data-cert=\"1\">(Click to view)</button>",
+      "Graduated with a Very Good rating.",
+      "Professional Diploma in Diagnostic &amp; Interventional Cardiac Catheterization | The Consultation and Training Center, Applied Science Private University | 2023–2024 <button class=\"cert-link\" data-cert=\"3\">(Click to view)</button>"
+    ],
+    certs:[
+      "ACLS — Advanced Cardiovascular Life Support <button class=\"cert-link\" data-cert=\"5\">(Click to view)</button>",
+      "BLS — Basic Life Support <button class=\"cert-link\" data-cert=\"6\">(Click to view)</button>",
+      "Infection Prevention and Control <button class=\"cert-link\" data-cert=\"4\">(Click to view)</button>",
+      "Management of Cardiac Arrhythmias <button class=\"cert-link\" data-cert=\"7\">(Click to view)</button>",
+      "Professional Diploma in Diagnostic &amp; Interventional Cardiac Catheterization — The Consultation and Training Center, Applied Science Private University <button class=\"cert-link\" data-cert=\"3\">(Click to view)</button>"
+    ],
+    work:["Tafileh Governmental Hospital — Cath Lab Technician | 3 years <button class=\"cert-link\" data-cert=\"9\">(Click to view)</button>","Al-Bashir Hospital — Cath Lab Technician | 1 year <button class=\"cert-link\" data-cert=\"8\">(Click to view)</button>","Tafileh Governmental Hospital — Cardiac Care Unit (CCU) | 2 years <button class=\"cert-link\" data-cert=\"9\">(Click to view)</button>"],
+    skills:["Diagnostic Coronary Angiography and Percutaneous Coronary Intervention (PCI)","Radial and Femoral Vascular Access; Sheath Removal","Hemodynamic Monitoring; Temporary Pacemaker and Intra-Aortic Balloon Pump (IABP)","Patient Preparation and Post-Procedural Care","Management of Cardiac Emergencies and Cath Lab Complications","Infection Control and Radiation Safety","Medical Documentation and Clinical Handover","Pericardiocentesis (Pericardial Fluid Aspiration)"],
+    languages:"Arabic: Native | English: Good",
+    license:"Nursing Practice License - Jordanian Ministry of Health (Click to view)"
+  }
+};
+
+let arabicTranslationPromise = null;
+async function setLanguage(lang){
+ if(lang === "ar" && !window.arTranslation){
+   if(!arabicTranslationPromise){
+     arabicTranslationPromise = new Promise((resolve,reject)=>{
+       const script=document.createElement('script');
+       script.src='assets/arabic-translation.js';
+       script.onload=resolve;
+       script.onerror=()=>{arabicTranslationPromise=null;reject(new Error('تعذر تحميل الترجمة العربية'));};
+       document.head.appendChild(script);
+     });
+   }
+   try { await arabicTranslationPromise; }
+   catch(error){ alert('تعذر تحميل الترجمة العربية. تحقق من الاتصال ثم حاول مرة أخرى.'); return; }
+ }
+ const t=lang === "ar" ? window.arTranslation : translations.en;
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ document.querySelector(".name").textContent=t.name;
+ document.querySelector(".role").textContent=t.role;
+ document.querySelector(".location").textContent=t.location;
+ document.querySelectorAll("section h2").forEach((el,i)=>el.textContent=t.headings[i]);
+ const sections=document.querySelectorAll("main.cv section");
+ sections[0].querySelector("p").textContent=t.summary;
+ sections[1].querySelectorAll(".entry").forEach((el,i)=>el.innerHTML=t.education[i]);
+ sections[2].querySelectorAll("li").forEach((el,i)=>el.innerHTML=t.certs[i]);
+ sections[3].querySelectorAll(".entry").forEach((el,i)=>el.innerHTML=t.work[i]);
+ sections[4].querySelectorAll("li").forEach((el,i)=>el.textContent=t.skills[i]);
+ sections[5].querySelector("p").textContent=t.languages;
+ sections[6].querySelector(".entry").innerHTML='<button class="cert-link" data-cert="2">'+t.license+'</button>';
+ document.getElementById("languageToggle").textContent=lang==="en"?"العربية":"English";
+ document.getElementById("languageToggle").setAttribute("aria-label",lang==="en"?"Switch to Arabic":"Switch to English");
+}
+
+const portrait=document.getElementById('portrait');
+const modal=document.getElementById('modal');
+const modalImage=document.getElementById('modalImage');
+const modalScroll=document.getElementById('modalScroll');
+const closeBtn=document.getElementById('close');
+let lastFocus=null;
+function openImage(src,alt){
+ lastFocus=document.activeElement;
+ modalImage.classList.remove('zoomed');
+ modalScroll.scrollTop=0; modalScroll.scrollLeft=0;
+ modalImage.src=src; modalImage.alt=alt;
+ modal.classList.add('open'); modal.setAttribute('aria-hidden','false');
+ document.body.classList.add('modal-open');
+ document.body.style.overflow='hidden'; closeBtn.focus();
+}
+function closeImage(){
+ if(!modal.classList.contains('open'))return;
+ modal.classList.remove('open'); modal.setAttribute('aria-hidden','true');
+ document.body.classList.remove('modal-open');
+ document.body.style.overflow=''; modalImage.removeAttribute('src');
+ if(lastFocus&&lastFocus.focus)lastFocus.focus();
+}
+portrait.addEventListener('click',()=>openImage(portraitSrc,'Full-size profile photo'));
+portrait.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openImage(portraitSrc,'Full-size profile photo')}});
+const certificateOrder=["1","3","5","6","4","7","8","9","2"];
+let currentCertificate="1";
+function openCertificate(id){
+ currentCertificate=String(id);
+ openImage(certificatePaths[currentCertificate],"Certificate preview");
+}
+function stepCertificate(direction){
+ const i=certificateOrder.indexOf(currentCertificate);
+ const next=(i+direction+certificateOrder.length)%certificateOrder.length;
+ openCertificate(certificateOrder[next]);
+}
+// Delegated click handling survives language changes, which rebuild certificate buttons.
+document.addEventListener('click',event=>{
+ const button=event.target.closest('[data-cert]');
+ if(button){event.preventDefault();openCertificate(button.dataset.cert);}
+});
+document.getElementById("viewerPrev").addEventListener("click",()=>stepCertificate(-1));
+document.getElementById("viewerNext").addEventListener("click",()=>stepCertificate(1));
+document.getElementById("languageToggle").addEventListener("click",()=>setLanguage(document.documentElement.lang==="en"?"ar":"en"));
+
+// Floating actions stay hidden on entry, appear during navigation, then fade after 3 seconds.
+let controlsHideTimer=null;
+function revealFloatingControls(){
+ if(document.body.classList.contains('modal-open')) return;
+ document.body.classList.remove('controls-hidden');
+ if(controlsHideTimer) clearTimeout(controlsHideTimer);
+ controlsHideTimer=setTimeout(()=>{
+   if(!document.body.classList.contains('modal-open')) document.body.classList.add('controls-hidden');
+ },3000);
+}
+window.addEventListener('scroll',revealFloatingControls,{passive:true});
+window.addEventListener('wheel',revealFloatingControls,{passive:true});
+window.addEventListener('touchmove',revealFloatingControls,{passive:true});
+window.addEventListener('keydown',event=>{
+ if(['ArrowDown','ArrowUp','PageDown','PageUp','Home','End',' '].includes(event.key)) revealFloatingControls();
+});
+
+document.getElementById("pdfDownload").addEventListener("click",()=>{
+  const link=document.createElement("a");
+  link.href="assets/Mohammad_Khair_CV_Formatted_Final.pdf";
+  link.download="Mohammad_Khair_CV_Formatted_Final.pdf";
+  document.body.appendChild(link); link.click(); link.remove();
+});
+
+
+setLanguage("en");
+closeBtn.addEventListener('click',closeImage);
+modal.addEventListener('click',e=>{if(e.target===modal)closeImage()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeImage(); if(modal.classList.contains('open')&&e.key==='ArrowLeft')stepCertificate(1); if(modal.classList.contains('open')&&e.key==='ArrowRight')stepCertificate(-1)});
+modalImage.addEventListener('click',()=>modalImage.classList.toggle('zoomed'));
+</script>
+</body>
+</html>
